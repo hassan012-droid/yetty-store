@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ord_42522f1ef7f64b31",
+    "orderNumber": "CF-20261207-0001",
+    "customer": {
+      "fullName": "Test User",
+      "phone": "08012345678",
+      "address": "12 Test Street"
+    },
+    "userId": "usr_e5b8abb06574c887",
+    "items": [
+      {
+        "productId": "men-solid-leather-backpack",
+        "name": "MEN SOLID LEATHER BACKPACK",
+        "price": 28000,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 56000,
+    "status": "Paid",
+    "createdAt": "2026-12-07T15:21:39.990Z"
+  }
+]

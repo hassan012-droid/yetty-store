@@ -1,0 +1,110 @@
+[
+  {
+    "id": "men-solid-leather-backpack",
+    "name": "MEN SOLID LEATHER BACKPACK",
+    "category": "Backpacks",
+    "price": 28000,
+    "oldPrice": 32000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "solid-leather-toiletry-pouch-for-men",
+    "name": "SOLID LEATHER TOILETRY POUCH FOR MEN",
+    "category": "Toiletry Pouches",
+    "price": 7500,
+    "oldPrice": 10000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "multifunctional-cross-bag-unisex",
+    "name": "MULTIFUNCTIONAL CROSS BAG (UNISEX)",
+    "category": "Cross Bags",
+    "price": 7000,
+    "oldPrice": null,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "laptop-tote-bag",
+    "name": "LAPTOP TOTE BAG",
+    "category": "Laptop Bags",
+    "price": 16500,
+    "oldPrice": 20000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "true-leather-men-wallet",
+    "name": "TRUE LEATHER MEN WALLET",
+    "category": "Wallets",
+    "price": 7500,
+    "oldPrice": null,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "solid-hand-bag-work-structure",
+    "name": "SOLID HAND BAG (WORK STRUCTURE)",
+    "category": "Hand Bags",
+    "price": 15500,
+    "oldPrice": 20000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "solid-unisex-work-structured-laptop-bag",
+    "name": "SOLID UNISEX WORK STRUCTURED LAPTOP BAG",
+    "category": "Tote Bags",
+    "price": 26500,
+    "oldPrice": 30000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "guoluolan-mini-bag",
+    "name": "GUOLUOLAN MINI BAG",
+    "category": "Aceminies Collections",
+    "price": 10500,
+    "oldPrice": 14000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "gym-bag",
+    "name": "GYM BAG",
+    "category": "Gym Bags",
+    "price": 7000,
+    "oldPrice": null,
+    "stock": 37,
+    "badge": "Best seller"
+  },
+  {
+    "id": "men-clipper-toiletry-pouch",
+    "name": "MEN CLIPPER/TOILETRY POUCH",
+    "category": "Toiletry Pouches",
+    "price": 6500,
+    "oldPrice": 10000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "heavyduty-backpack-traveling-backpack",
+    "name": "HEAVYDUTY BACKPACK TRAVELING BACKPACK",
+    "category": "Backpacks",
+    "price": 30000,
+    "oldPrice": 38000,
+    "stock": 37,
+    "badge": ""
+  },
+  {
+    "id": "stylish-hobo-bag",
+    "name": "STYLISH HOBO BAG",
+    "category": "Boho Bags",
+    "price": 14000,
+    "oldPrice": 18000,
+    "stock": 37,
+    "badge": ""
+  }
+]

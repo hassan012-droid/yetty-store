@@ -1,0 +1,11 @@
+[
+  {
+    "id": "usr_e5b8abb06574c887",
+    "fullName": "Test User",
+    "email": "test@example.com",
+    "passwordHash": "$2b$12$sWW/jaugzw78BsK0fHZnU.SFLscOoi7MCTXNKPFh3XtcezxPxK2i6",
+    "referralCode": null,
+    "role": "customer",
+    "createdAt": "2026-12-07T15:21:39.922Z"
+  }
+]
